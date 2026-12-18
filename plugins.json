@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "plugins": [
+    {
+      "id": "openbidkit-pet",
+      "name": "健晟桌宠（简化版）",
+      "description": "静态 logo 悬浮窗版本：保留任务状态、Agent 问答、一级目录确认与 AI 对话。",
+      "version": "1.5.2",
+      "author": "FB208",
+      "repository": "https://github.com/M-M-2021818/jiansheng-plugin",
+      "releaseUrl": "https://raw.githubusercontent.com/M-M-2021818/jiansheng-plugin/main/openbidkit-pet-v1.5.2.zip",
+      "tags": [
+        "桌宠",
+        "悬浮窗",
+        "任务状态",
+        "AI对话"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/M-M-2021818/jiansheng-plugin/main/icon.png",
+      "downloadCount": 0
+    }
+  ]
+}
